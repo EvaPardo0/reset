@@ -1,0 +1,376 @@
+'es-ES'⇒'en-US'
+DW=['D','L','M','X','J','V','S']⇒DW=['Su','M','Tu','W','Th','F','Sa']
+'Cada día':r.d.length?[1,2,3,4,5,6,0]⇒'Every day':r.d.length?[0,1,2,3,4,5,6]
+:'Cuando quiera')+(r.h?', '+{m:'por la mañana',t:'por la tarde',n:'por la noche'}⇒:'Whenever you want')+(r.h?', '+{m:'morning',t:'afternoon',n:'night'}
+n:'Skincare de mañana'⇒n:'Morning skincare'
+n:'Skincare de noche'⇒n:'Night skincare'
+DN=['domingos','lunes','martes','miércoles','jueves','viernes','sábados'],D1=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],NU=['','un paso','dos','tres','cuatro','cinco','seis','siete','ocho']⇒DN=['Sundays','Mondays','Tuesdays','Wednesdays','Thursdays','Fridays','Saturdays'],D1=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],NU=['','one step','two steps','three steps','four steps','five steps','six steps','seven steps','eight steps']
+'Me voy un fin de semana sola'⇒'I go away for a weekend by myself'
+'Doy una charla sin leer las notas'⇒'I give a talk without reading off my notes'
+'Hago mi primera venta','2027⇒'I make my first sale','2027
+'Corro mi primera carrera','2027⇒'I run my first race','2027
+'Tengo tres meses de colchón','2027⇒'I have three months of savings','2027
+'Francés, veinte minutos','y'⇒'French, twenty minutes','y'
+'Estirar antes de dormir'⇒'Stretch before bed'
+'Playa, libro y nadie esperándome. Quiero más días así.'⇒'Beach, a book, nobody waiting for me. I want more days like this one.'
+'Hoy quiero enseñar lo que hago sin pedir perdón.'⇒'Today I want to show my work and not apologize for it first.'
+'Que el día vaya lento.'⇒'Slow day, please.'
+S.name='Alba'⇒S.name='Maya'
+[['Limpiador',''],['Crema',''],['Protector solar','']]⇒[['Cleanser',''],['Moisturizer',''],['Sunscreen','']]
+[['Limpiador',''],['Sérum',''],['Crema','']]⇒[['Cleanser',''],['Serum',''],['Moisturizer','']]
+[['Limpiador','El de avena'],['Crema','La ligera'],['Protector solar','El de cada día']]⇒[['Cleanser','The oat one'],['Moisturizer','The light one'],['Sunscreen','The everyday one']]
+[['Limpiador','El de avena'],['Tónico',''],['Exfoliante',''],['Sérum','El del bote azul'],['Contorno de ojos',''],['Crema','La espesa']]⇒[['Cleanser','The oat one'],['Toner',''],['Exfoliant',''],['Serum','The blue bottle'],['Eye cream',''],['Moisturizer','The thick one']]
+', hecho hoy'⇒', done today'
+'Modo pausa'⇒'On a break'
+'Vida entera'⇒'A bit of everything'
+'Todo a una carta'⇒'All in on one thing'
+'go:1','Un día'⇒'go:1','One day'
+'go:s','Al domingo'⇒'go:s','To Sunday'
+'go:e','Fin de mes'⇒'go:e','End of the month'
+Estos días son de prueba. El 1 de enero empiezas limpia y se quedan tu carta, tus rutinas, tus metas y tu diario.⇒These are practice days. On January 1 you start fresh and keep your letter, routines, goals and journal.
+'Estás viendo un ejemplo.'⇒'This is an example.'
+'Estás mirando más adelante. Lo que marques aquí no cambia lo tuyo.'⇒'You’re looking ahead. Nothing you tap here changes your real one.'
+'Adelanta el tiempo:'⇒'Skip ahead:'
+'Volver a lo mío'⇒'Back to mine'
+'Empezar la mía'⇒'Start mine'
+'Volver a hoy sin las marcas'⇒'Back to today, unmarked'
+opacity:.8">Entra</p>⇒opacity:.8">In</p>
+opacity:.8">Sale</p>⇒opacity:.8">Out</p>
+aria-label="Ya es verdad: ⇒aria-label="It happened: 
+'Todo el año':'Solo en '+lo(x.m)⇒'All year':'Only in '+lo(x.m)
+'Editar','gh','style⇒'Edit','gh','style
+Empieza por una de estas⇒Start with one of these
+'Otra, la mía'⇒'No, I have my own'
+}, hecha" style⇒}, done" style
+'Hecha':l.t.length?'A medias'⇒'Done':l.t.length?'Halfway'
+'Ver':'Hacer','gh'⇒'See':'Start','gh'
+<h1>Rutinas</h1>⇒<h1>Routines</h1>
+aria-label="Nueva rutina"⇒aria-label="New routine"
+Toca el círculo si ya la has hecho, o ábrela y ve paso a paso. Al acabar se pinta tu rueda.⇒Tap the circle if you already did it, or open it and go step by step. It fills in your wheel when you finish.
+<h2 class="t">Hoy</h2>⇒<h2 class="t">Today</h2>
+aria-label="Marcar ⇒aria-label="Mark 
+Hoy no te toca ninguna.⇒Nothing scheduled today.
+<h2 class="t">Cuando quieras</h2>⇒<h2 class="t">Whenever you want</h2>
+Hábitos sueltos</h2>⇒Single habits</h2>
+Cosas sin pasos, como leer o andar.⇒Things with no steps, like reading or going for a walk.
+', solo en '+lo(x.m)⇒', only in '+lo(x.m)
+'Añadir hábito'⇒'Add a habit'
+<h1>Metas</h1>⇒<h1>Goals</h1>
+aria-label="Nueva meta"⇒aria-label="New goal"
+Las cosas grandes de tu 2027, paso a paso.⇒The big stuff for 2027, one step at a time.
+>Ya es verdad</b>⇒>It happened</b>
+>Ahora:</b>⇒>Now:</b>
+Todos los pasos hechos. ¿Ya es verdad?⇒Every step is done. Did it happen?
+'Divídela en pasos'⇒'Break it into steps'
+'Añadir meta'⇒'Add a goal'
+Una meta grande no se tacha en un día. Aquí la partes en pasos y cada paso aparece en su mes.⇒You can’t check off a big goal in one day. Split it into steps here and each one shows up in its month.
+Planes con fecha⇒Plans with a date
+', día de prueba'⇒', practice day'
+aria-label="Añadir algo mío"⇒aria-label="Add something"
+Día redondo. Has tocado tu vida entera.⇒All ten today. Wow.
+Tu ${lo(m)} va de</span>⇒Your ${lo(m)} so far</span>
+'Tu '+lo(m)+' tendrá título en un par de días.':'Toca lo que hayas cuidado hoy.'⇒'Your '+lo(m)+' gets a title in a couple of days.':'Tap whatever you did something for today.'
+¿Lo hiciste?</p>⇒Did you do it?</p>
+'pok','Sí'⇒'pok','Yes'
+'No, otro día'⇒'No, another day'
+'rxu','Deshacer'⇒'rxu','Undo'
+`«${e(q.n)}» no te sale los ${DN[x.w]}.`⇒`“${e(q.n)}” never happens on ${DN[x.w]}.`
+'¿Te dejo ese día libre?','Sí, libre','Déjala ahí'⇒'Want that day off?','Yes, day off','Leave it'
+`¿La pasamos al ${D1[x.to]}?`,`Al ${D1[x.to]}`,'Déjala ahí'⇒`Move it to ${D1[x.to]}?`,`${D1[x.to]} it is`,'Leave it'
+`«${e(q.n)}» se te queda a medias.`,`¿La dejamos en ${NU[x.keep.length]||'menos'}?`,'Sí, más corta','Déjala entera'⇒`You keep stopping halfway through “${e(q.n)}”.`,`Cut it down to ${NU[x.keep.length]||'fewer steps'}?`,'Yes, shorter','Keep all of it'
+Lo demás te lo guardo.⇒I’ll save the rest for you.
+`«${e(x.x.t)}» se te está resistiendo.`,'¿Qué parte harías esta semana?','Hacer esta parte','Déjalo entero'⇒`“${e(x.x.t)}” keeps getting pushed back.`,'Which part could you do this week?','I’ll do this part','Leave it whole'
+placeholder="Solo mirar precios" aria-label="La parte que harías esta semana"⇒placeholder="Just look at prices" aria-label="The part you could do this week"
+Escribe una parte pequeña.⇒Write one small part.
+Llevas dos semanas</p>⇒It’s been two weeks</p>
+Mira todo lo que ya es tuyo.⇒Come look at what you’ve done.
+'recap','Verlo'⇒'recap','Show me'
+Tu ${lo(m)} está listo⇒Your ${lo(m)} is ready
+Míralo y planea el siguiente.⇒Look back at it, then plan the next one.
+'close:'+m,'Verlo'⇒'close:'+m,'Show me'
+aria-label="Ya es verdad" style⇒aria-label="It happened" style
+'Es hoy':'Se acerca: '+fd(g.date)⇒'It’s today':'Coming up: '+fd(g.date)
+'La carta de las dos':'Tu carta de hoy'⇒'Your card with your friend':'Today’s card'
+align-items:center">Hecha</b>⇒align-items:center">Done</b>
+B('dok','Hecha'⇒B('dok','Done'
+'Mandársela'⇒'Send it to her'
+'Dame otra'⇒'Give me another one'
+font-size:34px">Tu carta de hoy</span>⇒font-size:34px">Today’s card</span>
+'Hace dos semanas que no cuidas '+e(AR[IX[cold()]].n)+'. ':''}Tócala para darle la vuelta⇒'You haven’t touched '+e(AR[IX[cold()]].n)+' in two weeks. ':''}Tap to flip it
+'Sácame del móvil','Un plan ya'⇒'Get me off my phone','Something to do right now'
+'Con una amiga',S.duo?'«'+e(S.duo)+'»':'La misma carta'⇒'With a friend',S.duo?'“'+e(S.duo)+'”':'You both get the same card'
+Tu siguiente paso</h2>⇒Your next step</h2>
+aria-label="Hecho" style⇒aria-label="Done" style
+Para ${gmo(stp[1].m)}. ⇒By ${gmo(stp[1].m)}. 
+Rutinas de hoy</h2>${B('tab:rut','Todas'⇒Today’s routines</h2>${B('tab:rut','See all'
+'Hoy es un día malo'⇒'Today is a bad day'
+El cambio de la semana⇒This week’s change
+Hecho. Ya forma parte de tu vida.⇒Done. That one’s yours now.
+'chg:'+m+':'+w,'Deshacer'⇒'chg:'+m+':'+w,'Undo'
+'chg:'+m+':'+w,'Ya lo he hecho'⇒'chg:'+m+':'+w,'I did it'
+Una línea de hoy</h2>⇒One line about today</h2>
+placeholder="Lo que no quiero olvidar" aria-label="Una línea de hoy"⇒placeholder="Something I don’t want to forget" aria-label="One line about today"
+Hace un mes escribiste⇒A month ago you wrote
+Este mes haces verdad⇒By the end of the month
+'Volver a mi carta'⇒'Back to my letter'
+', un paso más':''⇒', level two':''
+font-weight:550">${t?'Ya es verdad.</p>'⇒font-weight:550">${t?'It’s true now.</p>'
+'Hacer mi imagen','bt lt'⇒'Make my picture','bt lt'
+'Te espera en '+lo(i)+'.':'La estás haciendo verdad.'⇒'This one starts in '+lo(i)+'.':'Working on it.'
+<p class="m">Empecé</p>⇒<p class="m">I started out</p>
+c.w1?'Ahora':'Lo hago para'}⇒c.w1?'Now I’m':'Why'}
+'Volver a ver mi '+lo(i)⇒'Watch my '+lo(i)+' again'
+<h2 style="margin:32px 0 6px">Cada día</h2>⇒<h2 style="margin:32px 0 6px">Every day</h2>
+Cuatro cambios⇒Four changes
+`Se abre el ${j*7+1} de ${lo(i)}`:'Se abre en '+lo(i)⇒`Opens on ${lo(i)} ${j*7+1}`:'Opens in '+lo(i)
+0 10px">En tus metas</h2>⇒0 10px">From your goals</h2>
+Ningún paso para ${lo(i)}.⇒No steps for ${lo(i)}.
+Tus días</h2>⇒Your days</h2>
+[...'LMXJVSD']⇒[...'SMTWTFS']
+off=(new Date(2027,i,1).getDay()+6)%7⇒off=new Date(2027,i,1).getDay()
+Para que la frase sea tuya: haz al menos tres cambios y dedícate a este ámbito casi la mitad de los días.⇒To make the line true, do at least three of the changes and show up for this almost half the days.
+' Sigue abierta, puedes acabarla cuando quieras.'⇒' It stays open, so finish it whenever you want.'
+B('aj','Personalizar'⇒B('aj','Settings'
+[['carta','Mi carta'],['anio','Mi año'],['diario','Diario']]⇒[['carta','My letter'],['anio','My year'],['diario','Journal']]
+Escrita para el 31 de diciembre. Lo que está en negro ya es verdad.⇒Written for December 31. The lines in black already happened.
+'Querida '+e(S.name):'Querida yo'⇒'Dear '+e(S.name):'Dear me'
+}:</p>${QN.map⇒},</p>${QN.map
+}:</h1>${ME.map⇒},</h1>${ME.map
+Lo guardabas todo. Ahora lo vives.⇒Love, me
+'Toca otra vez: cambia tu carta y conserva lo tuyo':'Rehacer mi carta'⇒'Tap again: new letter, everything else stays':'Rewrite my letter'
+Tu rueda crece porque cada mes un ámbito sube de nivel.⇒Your wheel gets bigger because one area goes up a level every month.
+'Hacer la imagen de '+lo(m)⇒'Make a picture of '+lo(m)
+Así cambio</h2>⇒What’s changing</h2>
+'. Empecé: '+⇒'. Started out: '+
+'En ello':'Llega en '+lo(c[0])⇒'Working on it':'Coming in '+lo(c[0])
+Mis ins y outs</h2>⇒My ins and outs</h2>
+'Hacer mi imagen','bt w'⇒'Make my picture','bt w'
+'Una línea al día. A final de año, todo lo que no querías olvidar.':'Escribe una línea en Hoy y se guarda aquí. A final de año tendrás todo lo que no querías olvidar.'⇒'One line a day. By December you’ll have the whole year.':'Write one line in Today and it gets saved here. By December you’ll have the whole year.'
+La vida que guardas, vívela.⇒Everything you saved for later.
+alt="Rueda completa con diez ámbitos en satén"⇒alt="A full wheel with ten areas in satin"
+Elige la vida que quieres. Cada mes haces tuya una parte, y en diciembre la estás viviendo.⇒The gym, the skincare, the trip, the clean room. You do one of them each month, and we start with the two you want most.
+'Elegir mi vida'⇒'Start'
+'Instalar en el móvil'⇒'Add to my phone'
+'Ver un ejemplo empezado','gh w','style="margin-top:8px"'⇒'Show me an example','gh w','style="margin-top:8px"'
+'Ver un ejemplo empezado','gh w','style="margin-top:10px"'⇒'Show me an example','gh w','style="margin-top:10px"'
+'Recuperar lo que borré'⇒'Bring back what I deleted'
+'Ya tengo una copia'⇒'I have a backup'
+¿Qué vida guardas?⇒What’s on your Pinterest?
+Es el punto de partida. Ahora la hacemos tuya.⇒Pick the closest one. You’ll change it in a second.
+¿La quieres en tu vida?⇒Do you want this?
+'sc:0','Paso'⇒'sc:0','Pass'
+'sc:1','La quiero'⇒'sc:1','I want it'
+¿Cuáles dos te cambiarían la vida?⇒Which two do you want most?
+Empiezas por esas y son en las que llegas más lejos.⇒You start with these, and you’ll go further in them.
+B('fin','Escribir mi carta'⇒B('fin','Write my letter'
+B('nameok','Escribir mi carta'⇒B('nameok','Write my letter'
+31 de diciembre de 2027⇒December 31, 2027
+Hoy ninguna es verdad. Cada mes haces verdad una.⇒None of this is true yet. One a month.
+'Empezar por '+lo(nm())⇒'Start with '+lo(nm())
+'Compartir mis ins y outs'⇒'Share my ins and outs'
+'Elegir otra vida'⇒'Pick again'
+Ahora mismo aquí estoy⇒Right now I’m
+0 11px">Lo hago para</p>⇒0 11px">Why I’m doing it</p>
+En tus metas, este mes⇒From your goals, this month
+'Se quedó de '+gmo(q.m)+'. '⇒'Left over from '+gmo(q.m)+'. '
+'A '+lo(i+1),'gh'⇒'Move to '+lo(i+1),'gh'
+'Empezar '+lo(i),'bt lt w'⇒'Start '+lo(i),'bt lt w'
+'Es lo que haces tuyo este mes':'Ya es parte de tu vida'⇒'This is your focus this month':'You already have this one down'
+'. En '+lo(nx)+' sube otro nivel'⇒'. It goes up a level in '+lo(nx)
+`Este es tu mínimo. En ${lo(nx)} sube de nivel.`:'Aquí te basta con lo mínimo.'⇒`This is your minimum. It goes up a level in ${lo(nx)}.`:'The minimum is enough here.'
+placeholder="Una línea para mí, si quieres" aria-label="Una línea para mí"⇒placeholder="A line for yourself, if you want" aria-label="A line for yourself"
+Hecho por hoy</b>⇒Done for today</b>
+':0','Quitar','gh'⇒':0','Undo','gh'
+'Ver mi rutina'⇒'See my routine'
+'Hacer mi rutina'⇒'Do my routine'
+':'+(l+1),'Hecho','bt lt w'⇒':'+(l+1),'Done','bt lt w'
+'Hoy, lo mínimo: '⇒'Just the minimum: '
+'mark:'+k+':1','Ya lo he hecho'⇒'mark:'+k+':1','I already did it'
+hd('Rutinas')⇒hd('Routines')
+hd('Hábitos')⇒hd('Habits')
+hd('Metas')⇒hd('Goals')
+'+ Añadir'⇒'+ Add'
+'Ahora: '+e(nxt(g).t)⇒'Now: '+e(nxt(g).t)
+'Ponle fecha':f.id?'Editar hábito':'Nuevo hábito'⇒'Pick a date':f.id?'Edit habit':'New habit'
+'Escríbelo como si ya fuera verdad':g?'Tu plan':'¿Qué haces?'⇒'Write it like it already happened':g?'Your plan':'What is it?'
+'Corro mi primera carrera':'Francés, veinte minutos'⇒'I run my first race':'French, twenty minutes'
+¿De qué ámbito?⇒Which area?
+0 11px">¿Cuándo?</p>⇒0 11px">When?</p>
+aria-label="Fecha"⇒aria-label="Date"
+Si no sabes el día, pon uno aproximado.⇒If you don’t know the exact day, guess.
+'f:per:y','Todo el año'⇒'f:per:y','All year'
+'f:per:m','Solo en '+lo(f.m)⇒'f:per:m','Only in '+lo(f.m)
+'fsave','Guardar'⇒'fsave','Save'
+'fdel','Quitar'⇒'fdel','Remove'
+'Guardar y añadir otra'⇒'Save and add another'
+Copia este texto⇒Copy this text
+aria-label="Lo mío"⇒aria-label="My stuff"
+¿Cuánto tiempo tienes?⇒How long do you have?
+'Tengo ganas'⇒'I’m up for it'
+'Estoy cansada'⇒'I’m tired'
+'Cinco minutos','calma'⇒'Five minutes','calma'
+'Media hora','cultura'⇒'Half an hour','cultura'
+'Una tarde','estilo'⇒'An afternoon','estilo'
+'pgo','Me voy'⇒'pgo','Okay, going'
+'Dame otro'⇒'Another one'
+'Ponerle fecha'⇒'Put it on a date'
+Deja el móvil.⇒Put your phone down.
+Tu plan: ${⇒Your plan: ${
+ Cuando vuelvas, me lo cuentas.⇒ Tell me how it went after.
+B('x','Vale'⇒B('x','Okay'
+Hace dos semanas esto no existía⇒Your first two weeks
+Has cuidado ${⇒You showed up for ${
+' y $1'⇒' and $1'
+Te está costando arrancar. Empieza hoy por una sola cosa.⇒Slow start, that’s fine. Do one thing today.
+${C==1?'Ya hay un cambio en tu vida':'Ya hay '+(['','','dos','tres','cuatro','cinco','seis'][C]||'muchos')+' cambios en tu vida'} que antes solo estaba${C==1?'':'n'} guardado${C==1?'':'s'}.⇒${C==1?'You made one change':'You made '+(['','','two','three','four','five','six'][C]||'a lot of')+' changes'} that used to be just ${C==1?'a saved pin':'saved pins'}.
+Lo que no querías olvidar⇒What you didn’t want to forget
+'Seguir con mi vida'⇒'Keep going'
+<h2>Tu imagen</h2>⇒<h2>Your picture</h2>
+'shx','Volver'⇒'shx','Back'
+alt="Imagen para compartir"⇒alt="Picture to share"
+Desde aquí no puedo guardarla sola. Mantén pulsada la imagen.⇒I can’t save it from here. Press and hold the picture.
+'También puedes mantenerla pulsada.'⇒'You can also press and hold it.'
+'shgo','Compartir'⇒'shgo','Share'
+'Guardar en el móvil'⇒'Save to my phone'
+'Guardar imagen'⇒'Save picture'
+Preparando tu imagen⇒Making your picture
+['Tu rutina','']⇒['Your routine','']
+B('rut:'+q.id,'Volver'⇒B('rut:'+q.id,'Back'
+['Has abierto esto en vez de seguir igual. Cuenta.']⇒['You opened this. On a day like today, that counts.']
+Si llevas muchos días así, cuéntaselo a alguien de confianza o a un profesional.⇒If it’s been like this for a while, please tell someone you trust, or a professional.
+'Terminar':'Hecho, siguiente'⇒'Finish':'Done, next'
+'redit:'+q.id,'Cambiar'⇒'redit:'+q.id,'Edit'
+. Cuida ${⇒. For ${
+.join(' y ')||'lo que elijas'⇒.join(' and ')||'whatever you pick'
+Hecha por hoy⇒Done for today
+'rok:'+q.id,'Deshacer'⇒'rok:'+q.id,'Undo'
+'Hacerla paso a paso'⇒'Go step by step'
+'Ya la he hecho'⇒'I already did it'
+ov.nw?'Nueva rutina':'Tu rutina'⇒ov.nw?'New routine':'Your routine'
+Empieza por una</p>⇒Start with one of these</p>
+0 2px">Nombre</label>⇒0 2px">Name</label>
+placeholder="Pelo de los domingos"⇒placeholder="Sunday hair"
+">Pasos</p>⇒">Steps</p>
+Paso ${i+1}⇒Step ${i+1}
+Producto o detalle⇒Product or detail
+aria-label="Quitar"⇒aria-label="Remove"
+'Añadir paso'⇒'Add a step'
+Los que quitaste. Toca uno para volver a ponerlo.⇒Steps you removed. Tap one to put it back.
+¿Qué cuida?⇒What is it for?
+¿Qué días?⇒Which days?
+[1,2,3,4,5,6,0].map(d=>`<button data-a="rd⇒[0,1,2,3,4,5,6].map(d=>`<button data-a="rd
+Si no marcas ninguno, se queda en «Cuando quieras».⇒If you don’t pick any, it goes under “Whenever you want”.
+[['m','Mañana'],['t','Tarde'],['n','Noche']]⇒[['m','Morning'],['t','Afternoon'],['n','Night']]
+'rsave','Guardar'⇒'rsave','Save'
+'Quitar rutina'⇒'Delete routine'
+'gedit:'+g.id,'Cambiar'⇒'gedit:'+g.id,'Edit'
+>Porque ${e(g.why)}⇒>Because ${e(g.why)}
+'Hecho':x==nxt(g)?'Ahora, '+gmo(x.m):'En '+gmo(x.m)⇒'Done':x==nxt(g)?'Now, '+gmo(x.m):'In '+gmo(x.m)
+Todavía no tiene pasos. Divídela y cada uno saldrá en su mes.⇒No steps yet. Break it up and each one shows up in its month.
+'Dividirla en pasos'⇒'Break it into steps'
+margin-bottom:8px">Ya es verdad</p>⇒margin-bottom:8px">It happened</p>
+'ownt:'+g.id,'Deshacer'⇒'ownt:'+g.id,'Undo'
+'ownt:'+g.id,'Ya es verdad'⇒'ownt:'+g.id,'It happened'
+font-size:40px">Nueva meta</h1>⇒font-size:40px">New goal</h1>
+'Tu meta':'Nueva meta'⇒'Your goal':'New goal'
+Escríbela como si ya fuera verdad⇒Write it like it already happened
+placeholder="Vivo sola"⇒placeholder="I live alone"
+¿Por qué la quieres? ⇒Why do you want it? 
+>Opcional<⇒>Optional<
+<span>Porque</span>⇒<span>Because</span>
+placeholder="quiero mi sitio"⇒placeholder="I want my own place"
+0 11px">Ámbito</p>⇒0 11px">Area</p>
+¿Para cuándo?⇒By when?
+Se reparten solos hasta esa fecha. Puedes mover cada uno.⇒They spread out on their own until that date. You can move any of them.
+aria-label="Mes del paso ${i+1}"⇒aria-label="Month for step ${i+1}"
+'gsave','Guardar'⇒'gsave','Save'
+'Quitar meta'⇒'Delete goal'
+¿Qué añades?⇒What are you adding?
+'Una meta grande','Algo que lleva meses. La partes en pasos.'⇒'A big goal','Something that takes months. You split it into steps.'
+'Una rutina','Varios pasos seguidos, como tu skincare o el gym.'⇒'A routine','A few steps in a row, like skincare or the gym.'
+'Un hábito','Una sola cosa que repites, como leer o andar.'⇒'A habit','One thing you repeat, like reading or walking.'
+¿Cómo te llamas?⇒What’s your name?
+aria-label="Tu nombre"⇒aria-label="Your name"
+Es para tu carta. No sale de tu móvil.⇒It’s for your letter. It stays on your phone.
+font-size:38px">Personalizar</h1>${B('x','Listo'⇒font-size:38px">Settings</h1>${B('x','Done'
+0 2px">Mi nombre</label>⇒0 2px">My name</label>
+Mis ámbitos</h2>⇒My areas</h2>
+Cámbiales el nombre para que sean los tuyos. Por ejemplo, Estudio puede ser Trabajo.⇒Rename them if you want. Study can be Work, for example.
+aria-label="Nombre de ⇒aria-label="Name for 
+En tu móvil</h2>⇒On your phone</h2>
+Se queda con su icono, como cualquier otra app.⇒It gets its own icon, like any other app.
+'Instalar la app'⇒'Install the app'
+Mirar más adelante</h2>⇒Look ahead</h2>
+Comprueba cómo queda dentro de unos días o al cerrar el mes. Lo tuyo se guarda y vuelves cuando quieras.⇒See what it looks like in a few days or at the end of the month. Yours is saved, and you can come back anytime.
+[['go:1','Un día'],['go:s','Al domingo'],['go:e','Fin de mes']]⇒[['go:1','One day'],['go:s','To Sunday'],['go:e','End of the month']]
+Tu copia</h2>⇒Backup</h2>
+Todo se guarda solo en este móvil. Haz una copia de vez en cuando.⇒Everything lives on this phone only. Save a backup every now and then.
+'Copia guardada':'Guardar una copia'⇒'Backup saved':'Save a backup'
+'Recuperar una copia'⇒'Restore a backup'
+'Copiado':'Copiar todo en texto'⇒'Copied':'Copy everything as text'
+Empezar de nuevo</h2>⇒Start over</h2>
+Borra tu carta, tus rutinas, tus metas y tu diario.⇒Deletes your letter, routines, goals and journal.
+'Toca otra vez para borrarlo todo':'Borrar todo y empezar'⇒'Tap again to delete everything':'Delete everything and start over'
+Empieza tu 2027</h1>⇒Your 2027 starts now</h1>
+Se quitan los días de prueba. Se quedan tu carta, tus rutinas, tus metas y tu diario.⇒The practice days go away. Your letter, routines, goals and journal stay.
+'nyok','Empezar'⇒'nyok','Start'
+Empezaste ${e((c.w0||'').toLowerCase()||'aquí')}.⇒You started out ${e((c.w0||'').toLowerCase()||'here')}.
+¿Y ahora cómo estás?⇒And now I’m
+'Ver mi '+lo(i)⇒'See my '+lo(i)
+'stx','Cerrar'⇒'stx','Close'
+'Guardar esta'⇒'Save this one'
+?'Cerrar':ov.w=='m'?(ov.i<11?'Planear '+lo(ov.i+1):'Leer mi carta'):'Empezar la semana'⇒?'Close':ov.w=='m'?(ov.i<11?'Plan '+lo(ov.i+1):'Read my letter'):'Start the week'
+'stn','Siguiente'⇒'stn','Next'
+Tu ${lo(m)}, por ahora⇒Your ${lo(m)}, so far
+Sale de lo que más cuidas: ${z.A[0].n.toLowerCase()} y ${z.A[1].n.toLowerCase()}. Si te cansas de ser siempre la misma, cuida otra cosa y verás cómo cambia.⇒It comes from what you did the most: ${z.A[0].n.toLowerCase()} and ${z.A[1].n.toLowerCase()}. Do more of something else and the title changes.
+El definitivo sale el último día de ${lo(m)}.⇒You get the final one on the last day of ${lo(m)}.
+font-size:42px">Con una amiga</h1>⇒font-size:42px">With a friend</h1>
+Elegid una palabra secreta. Si las dos escribís la misma, cada día os sale la misma carta.⇒Pick a secret word. If you both type the same one, you get the same card every day.
+Nuestra palabra⇒Our word
+'Empezar juntas'⇒'Start together'
+'Copiado, pégalo en vuestro chat':'Invitarla'⇒'Copied, paste it in your chat':'Invite her'
+'Volver a mis cartas'⇒'Back to my own cards'
+g.fillText('Ya es verdad',80,130)⇒g.fillText('It’s true now',80,130)
+ME[i]+' de 2027'⇒ME[i]+' 2027'
+'Mi 2027',70⇒'My 2027',70
+[['Entra','i'],['Sale','o']]⇒[['In','i'],['Out','o']]
+'1 día':n+' días'⇒'1 day':n+' days'
+s:'Esta semana has sido'⇒s:'Your week, in a title'
+s:'Lo que más has cuidado'⇒s:'You did the most for'
++' de siete'⇒+' out of seven'
+s:'Tu mejor día'⇒s:'Your best day'
+s:'Se quedó en blanco'⇒s:'Didn’t happen'
+f:'El lunes, empieza por ahí.'⇒f:'Start there on Monday.'
+'Sigues con':'Desde mañana'⇒'Keep going with':'Starting tomorrow'
+s:'Así fue tu'⇒s:'This was your'
+' cuidando tu vida':'Un mes en pausa. También cuenta.'⇒' of showing up':'You took this month off. It happens.'
+s:'Esto ya está hecho'⇒s:'You did these'
+s:'Salió de tu vida'⇒s:'This one’s gone'
+s:'Empezaste '+⇒s:'You started out '+
+c.w1=='Todavía a medias'?'Y sigues en ello'⇒c.w1=='Still working on it'?'And you’re still working on it'
+s:'Ya es verdad',b⇒s:'It’s true now',b
+'Se viene contigo a '+lo(i+1):'Te la llevas a 2028'⇒'This one comes with you to '+lo(i+1):'You’re taking this one to 2028'
+f:'Todavía le falta un poco.'⇒f:'Almost there.'
+s:'En '+lo(i)+' has sido'⇒s:'Your '+lo(i)+', in a title'
+g.fillText('La vida que guardas'⇒g.fillText('Saved for Later'
+'Mi 2027: '⇒'My 2027: '
+METAS\n⇒GOALS\n
+RUTINAS\n⇒ROUTINES\n
+HÁBITOS\n⇒HABITS\n
+[['hoy','Hoy'],['rut','Rutinas'],['metas','Metas'],['mes','Mes'],['ano','2027']]⇒[['hoy','Today'],['rut','Routines'],['metas','Goals'],['mes','Month'],['ano','2027']]
+'Los '+DN[x.w]+', libres.':q.n+', ahora los '+DN[x.to]+'.'⇒DN[x.w]+' are free now.':q.n+' is on '+DN[x.to]+' now.'
+q.n+', más corta.'⇒q.n+' is shorter now.'
+'Tu siguiente paso ya es más pequeño.'⇒'Your next step just got smaller.'
+'mi-2027.jpg'⇒'my-2027.jpg'
+'mi-vida-'⇒'my-backup-'
+'Falta escribir qué es.':!f.a?'Elige un ámbito.'⇒'Write what it is.':!f.a?'Pick an area.'
+'Ponle una fecha de 2027.'⇒'Pick a date in 2027.'
+'Ponle un nombre.':!q.s.length?'Añade al menos un paso.':!q.a.length?'Elige qué ámbito cuida.'⇒'Give it a name.':!q.s.length?'Add at least one step.':!q.a.length?'Pick what it’s for.'
+'Escribe tu meta.':!g.a?'Elige un ámbito.'⇒'Write your goal.':!g.a?'Pick an area.'
+/^porque\s+/i⇒/^because\s+/i
+'Hagamos el 2027 juntas. Abre «La vida que guardas», toca «Con una amiga» y escribe nuestra palabra: '⇒'Do 2027 with me. Open Saved for Later, tap “With a friend” and type our word: '
+'Nos ha salido esto hoy: «'+PL[S.day[S.now].i].s+'» ¿Lo hacemos?'⇒'This is our card today: “'+PL[S.day[S.now].i].s+'” Are we doing it?'
+Ese archivo no es una copia de esta app.⇒That file isn’t a backup from this app.
+'Cerrar'⇒'Close'
+0 12px">Idioma</h2>⇒0 12px">Language</h2>
+{weekday:'long',day:'numeric'}⇒{weekday:'long',month:'short',day:'numeric'}
